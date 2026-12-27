@@ -134,39 +134,39 @@ const quizDataList = [
 ];
 
 // ==========================================================================
-// 乙组：文言文理解简答题（15分制，完整覆盖字词释义、句子翻译、形象与双重视角寓意）
+// 乙组：文言文理解简答题（15分制 - 中等生精简易得分版）
 // ==========================================================================
 const essayDataList = [
     {
         id: 1,
         question: `（一）解释下列文言句子中画线字词的含义： <span style="color:var(--primary-color);">[4分]</span>` +
                   `${QUOTE_BOX("(a) 身<u>亡</u>所寄 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (b) 因往<u>晓</u>之<br>(c) 充塞<u>四虚</u> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (d) 其人<u>舍然</u>大喜")}`,
-        sampleAnswer: `• <strong>(a) 亡</strong>：通“无”，没有（读 <code>wú</code>）${PT(1)}；<br>` +
-                      `• <strong>(b) 晓</strong>：告知、开导${PT(1)}；<br>` +
-                      `• <strong>(c) 四虚</strong>：四方（指宇宙空间的四面八方）${PT(1)}；<br>` +
-                      `• <strong>(d) 舍然</strong>：消除疑虑的样子（“舍”通“释”，解除，读 <code>shì</code>）${PT(1)}。`,
-        teacherAnalysis: "<strong>【文言实词与通假字释义题】</strong>准确释义四个重点字词，每小题1分，共4分。"
+        sampleAnswer: `• <strong>(a) 亡</strong>：没有（通“无”）${PT(1)}<br>` +
+                      `• <strong>(b) 晓</strong>：开导 / 告知${PT(1)}<br>` +
+                      `• <strong>(c) 四虚</strong>：四面八方${PT(1)}<br>` +
+                      `• <strong>(d) 舍然</strong>：消除疑虑、放心的样子（“舍”通“释”）${PT(1)}`,
+        teacherAnalysis: "<strong>【评分说明】</strong>每小题只需写出核心白话意思即可得1分，不强求背诵术语。"
     },
     {
         id: 2,
         question: `（二）将下列两个文言句子翻译成现代汉语： <span style="color:var(--primary-color);">[4分]</span>` +
                   `${QUOTE_BOX("(a) 若屈伸呼吸，终日在天中行止，奈何忧崩坠乎？<br>(b) 日月星宿，亦积气中之有光耀者，只使坠，亦不能有所中伤。")}`,
-        sampleAnswer: `① <strong>(a) 译文</strong>：你的一举一动、一呼一吸，整天都在气体（天空）里面活动，为什么还要担忧天会塌陷坠落呢？${PT(2)}<br>` +
-                      `② <strong>(b) 译文</strong>：太阳、月亮和星辰，也不过是积聚的气体中发光的物体罢了，即使坠落下来，也不可能击伤什么人${PT(2)}。`,
-        teacherAnalysis: "<strong>【文言句子精准翻译题】</strong>重点落实关键字词：(a)若（你）、行止（活动）、奈何……乎（为什么……呢）；(b)星宿（星辰）、只使（纵使/即使）、中伤（打中伤害）。"
+        sampleAnswer: `① <strong>(a)</strong> 你一举一动、一呼一吸，整天都在天空（气体）里活动，为什么还要担心天塌下来呢？${PT(2)}<br>` +
+                      `② <strong>(b)</strong> 日月星辰也是气体中会发光的东西，就算掉下来，也不会砸伤人。${PT(2)}`,
+        teacherAnalysis: "<strong>【评分说明】</strong>句意通顺且译对关键字词即可拿满分：(a)若=你、行止=活动、奈何=为什么；(b)只使=即使/就算、中伤=砸伤/打伤。"
     },
     {
         id: 3,
         question: `（三）结合课文内容，说说你如何评价文中的<strong>“杞国人”</strong>和<strong>“晓之者（开导他的人）”</strong>这两个人物形象？ <span style="color:var(--primary-color);">[4分]</span>`,
-        sampleAnswer: `① <strong>对“杞国人”的评价</strong>：他为天地崩坠这样毫无根据、不可能发生的事情而废寝忘食，显得<strong>多愁善感、庸人自扰、缺乏基本自然常识</strong>${PT(1)}；但另一方面，他能跳出日常琐事去忧思天地宇宙的安危，并虚心听取别人意见、释然大喜，也反映出他<strong>心思敏锐、善思善听</strong>的一面${PT(1)}。<br>` +
-                      `② <strong>对“晓之者”的评价</strong>：他见到别人陷入焦虑时（“忧彼之所忧者”），没有冷嘲热讽或漠然置之，而是主动前去耐心解释，用通俗易懂的“积气”、“积块”之说循循善诱，直到对方完全释怀，展现出<strong>热心助人、富于同理心且善于说理</strong>的可贵品质${PT(2)}。`,
-        teacherAnalysis: "<strong>【人物形象多维评价题】</strong>全面分析杞国人的“庸人自扰与虚心善思”（2分）及晓之者的“热心助人与循循善诱”（2分）。"
+        sampleAnswer: `① <strong>杞国人</strong>：缺乏常识，爱为不会发生的事瞎操心（庸人自扰）${PT(1)}；但他也<strong>虚心听劝</strong>，听懂道理后马上就放心了${PT(1)}。<br>` +
+                      `② <strong>晓之者</strong>：<strong>热心助人、很有耐心</strong>，看到别人发愁没有嘲笑他，而是用浅显的道理慢慢开导他，直到他想通为止${PT(2)}。`,
+        teacherAnalysis: "<strong>【评分说明】</strong>杞国人答出“爱瞎操心/缺乏常识”（1分）和“虚心听劝”（1分）；晓之者答出“热心/有耐心”并结合课文说明（2分）。"
     },
     {
         id: 4,
-        question: `（四）《杞人忧天》这则寓言告诉我们什么道理？在现实生活中，我们应该如何区分“杞人忧天（无谓焦虑）”与“未雨绸缪（居安思危）”？<span style="background:var(--primary-color); color:#fff; font-size:11px; padding:1px 6px; border-radius:4px; margin-left:4px;">KBAT</span> <span style="color:var(--primary-color);">[3分]</span>`,
-        sampleAnswer: `① <strong>寓言揭示的道理</strong>：告诫人们<strong>不要为缺乏科学根据、完全不必要的事情而盲目恐慌、自寻烦恼</strong>，应当用科学理性的眼光认识世界；同时也倡导人们在他人陷入精神困顿时给予真诚的开导与关怀${PT(1.5)}。<br>` +
-                      `② <strong>“杞人忧天”与“未雨绸缪”的区别</strong>：“杞人忧天”是对主观臆想、脱离现实且无法控制的虚幻危机过度焦虑，只会消耗精力（内耗）；而“未雨绸缪”则是基于客观事实对可能发生的真实风险（如考试复习、气候变化、身体健康）提前做好周全准备，是积极理性的智慧${PT(1.5)}。`,
-        teacherAnalysis: "<strong>【高阶思维 KBAT 寓言寓意与思辨】</strong>点明不自寻烦恼及关爱他人的寓意（1.5分），清晰辨析“无谓空想焦虑（杞人忧天）”与“理性提前防范（未雨绸缪）”（1.5分）。"
+        question: `（四）《杞人忧天》这则寓言告诉我们什么道理？在现实生活中，“杞人忧天”和“未雨绸缪”有什么不同？<span style="background:var(--primary-color); color:#fff; font-size:11px; padding:1px 6px; border-radius:4px; margin-left:4px;">KBAT</span> <span style="color:var(--primary-color);">[3分]</span>`,
+        sampleAnswer: `① <strong>道理</strong>：告诉我们<strong>不要为没有根据、不会发生的事情胡思乱想、自寻烦恼</strong>${PT(1)}。<br>` +
+                      `② <strong>不同之处</strong>：“杞人忧天”是<strong>毫无根据地瞎担心</strong>，白白浪费精力${PT(1)}；“未雨绸缪”则是<strong>针对可能发生的真实问题，提前做好准备</strong>（如考试前先温习），是聪明的做法${PT(1)}。`,
+        teacherAnalysis: "<strong>【评分说明】</strong>点明“不要为没根据的事瞎操心”（1分），对比出“瞎担心”与“提前做准备”（各1分）。"
     }
 ];
